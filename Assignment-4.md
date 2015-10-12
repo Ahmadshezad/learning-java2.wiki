@@ -32,9 +32,11 @@ Any methods not implement in the interface class. Just create the definition in 
 
 
 Public void travel () {
+
                         System.out.println (deer travel);
 } 
   Public void noOfLegs () {
+
                        Return 0;
          }
 
