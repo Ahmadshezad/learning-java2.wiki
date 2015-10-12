@@ -40,8 +40,11 @@ Public void travel () {
 
 
 Public static void main (String args[] {
+
  DeerInt m = new DeerInt ();
+
                m.eat ();
+
                       m.travel ();
 
                   }
